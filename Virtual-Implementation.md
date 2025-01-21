@@ -10,3 +10,11 @@
 
 CIRCUIT DIAGRAM:
 ![Screenshot 2025-01-20 102351](https://github.com/user-attachments/assets/03c58909-8ea3-4433-8dd8-84e8a147868c)
+
+FLOW CHART:
+
+
+BOM:
+![WhatsApp Image 2025-01-21 at 9 45 42 PM](https://github.com/user-attachments/assets/70714e6d-0c36-4281-b8b0-b234f7c0c361)
+![WhatsApp Image 2025-01-21 at 9 45 44 PM](https://github.com/user-attachments/assets/e8a6933d-fe86-43a3-a9f2-3124c5652469)
+
