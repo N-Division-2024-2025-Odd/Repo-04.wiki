@@ -7,3 +7,6 @@
 ![image](https://github.com/user-attachments/assets/7160236f-b8cc-40f6-98f0-af9cd87aa1db)
 ![image](https://github.com/user-attachments/assets/5fbad33b-03ca-49fe-a803-9f739799d15d)
 ![WhatsApp Image 2025-01-21 at 9 26 06 PM](https://github.com/user-attachments/assets/f2190f04-71e2-45b9-b771-a8dd22138c22)
+
+CIRCUIT DIAGRAM:
+![Screenshot 2025-01-20 102351](https://github.com/user-attachments/assets/03c58909-8ea3-4433-8dd8-84e8a147868c)
