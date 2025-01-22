@@ -1,7 +1,10 @@
 Force Formula:
+
 F = μ × m × g
+
 Where:
 μ = Coefficient of friction
+
 m = Mass of the object (in kg)
 g = Acceleration due to gravity (9.8 m/s^2)
 Torque Formula:
