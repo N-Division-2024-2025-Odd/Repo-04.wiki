@@ -1,4 +1,4 @@
-| **Navigation** |
+
 |-----------------|
 | [Home](Home) |
 | [TEAM 04](TEAM-04) |
